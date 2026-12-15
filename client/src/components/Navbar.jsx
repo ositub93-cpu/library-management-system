@@ -21,9 +21,9 @@ export default function Navbar() {
         <div className="flex flex-wrap items-center gap-4 text-sm">
           <Link to="/" className="text-slate-700 hover:text-indigo-700">Books</Link>
           <Link to="/spaces/book" className="text-slate-700 hover:text-indigo-700">Book a Space</Link>
-          <span className="font-medium text-indigo-700" aria-live="polite">
+          <Link to="/reading-list" className="font-medium text-indigo-700 hover:underline" aria-live="polite">
             Reading list: {count}
-          </span>
+          </Link>
           {isAuthenticated ? (
             <button type="button" onClick={handleLogout} className="font-medium text-slate-700">
               Log out
